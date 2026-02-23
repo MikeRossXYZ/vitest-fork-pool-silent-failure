@@ -1,0 +1,12 @@
+{
+  "name": "vitest-abort-repro",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --experimental-strip-types generate-tests.ts && vitest run"
+  },
+  "devDependencies": {
+    "vitest": "4.0.16"
+  }
+}
